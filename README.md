@@ -16,7 +16,7 @@ The app interface is currently in Turkish. It starts with no sample courses or p
 
 ## Install on Windows
 
-1. Download and run `release/Campus Setup 1.0.1.exe`.
+1. Download and run the [Campus 1.0.1 Windows installer](https://github.com/efegul02/campus-dashboard-1.0/releases/download/v1.0.1/Campus-Setup-1.0.1.exe).
 2. Complete the setup wizard.
 3. Launch Campus from the Start menu or desktop shortcut.
 
@@ -29,9 +29,7 @@ npm ci
 npm start
 ```
 
-The development window reloads when `site.html` is saved.
-
-Build a Windows installer with:
+The development window reloads when `site.html` is saved. Build a Windows installer with:
 
 ```powershell
 npm run dist
