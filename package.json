@@ -1,0 +1,38 @@
+{
+  "name": "campus-student-dashboard",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Kişisel öğrenci çalışma alanı",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis",
+    "release": "electron-builder --win nsis --publish always"
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.campus.studentdashboard",
+    "productName": "Campus",
+    "directories": { "output": "release" },
+    "files": ["main.cjs", "site.html", "package.json"],
+    "win": { "target": ["nsis"] },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "publish": [{
+      "provider": "github",
+      "owner": "efegul02",
+      "repo": "campus-dashboard-1.0",
+      "releaseType": "release"
+    }]
+  }
+}
