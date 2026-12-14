@@ -1,61 +1,61 @@
 # Campus
 
-Kişisel, koyu temalı öğrenci çalışma alanı. Derslerini, görevlerini, haftalık programını, notlarını ve ders dosyalarını tek bir Windows masaüstü uygulamasında düzenle.
+Campus is a personal, dark-themed desktop workspace for students. Organize your courses, tasks, weekly schedule, notes, and study files in one Windows app.
 
-## Özellikler
+The app interface is currently in Turkish. It starts with no sample courses or personal information; users enter their own content.
 
-- Kendi derslerini ve çalışacağın kavramları ekle, düzenle ve ara.
-- Ödev ve görevlerini son tarihleriyle takip et.
-- Haftalık ders programını gün, saat ve konum bilgileriyle oluştur.
-- Kişisel notlarını yaz, ara ve düzenle.
-- Dosyalarını uygulamaya yükle; bu cihazda sakla ve gerektiğinde indir.
-- Görev, ders, not ve program verileri yerel uygulama profilinde saklanır.
-- Uygulama, GitHub Releases'ta yayınlanan yeni sürümleri kontrol edip indirme sonrası kurulum seçeneği gösterir.
+## Features
 
-Başlangıçta örnek ders veya kişisel bilgi bulunmaz; içerikleri kullanıcı kendisi girer.
+- Add, edit, and search your courses and the concepts you plan to study.
+- Track assignments and tasks with due dates.
+- Build a weekly class schedule with times and locations.
+- Write, search, and edit personal notes.
+- Upload, download, and remove study files stored on this device.
+- Keep course, task, schedule, and note data in the local app profile.
+- Check GitHub Releases for updates and install downloaded updates after confirmation.
 
-## Windows'ta kullanma
+## Install on Windows
 
-1. `release/Campus Setup 1.0.1.exe` kurulum dosyasını indir ve çalıştır.
-2. Kurulum adımlarını tamamla.
-3. Campus'u Başlat menüsünden veya masaüstü kısayolundan aç.
+1. Download and run `release/Campus Setup 1.0.1.exe`.
+2. Complete the setup wizard.
+3. Launch Campus from the Start menu or desktop shortcut.
 
-## Geliştirme
+## Development
 
-Node.js 24 LTS veya uyumlu bir sürümü kurduktan sonra proje klasöründe:
+Install Node.js 24 or a compatible version, then run these commands from the project folder:
 
 ```powershell
 npm ci
 npm start
 ```
 
-`site.html` kaydedildiğinde geliştirme penceresi otomatik yenilenir.
+The development window reloads when `site.html` is saved.
 
-Kurulum paketi oluşturmak için:
+Build a Windows installer with:
 
 ```powershell
 npm run dist
 ```
 
-Çıktı `release/` klasörüne yazılır.
+The installer is written to `release/`.
 
-## Yeni sürüm yayımlama
+## Publish a release
 
-1. Özelliği geliştir ve `package.json` içindeki sürüm numarasını artır (ör. `1.0.1` → `1.0.2`).
-2. Değişiklikleri `main` dalına gönder.
-3. Yeni sürüm etiketi oluşturup gönder:
+1. Implement the change and increment the version in `package.json` (for example, `1.0.1` to `1.0.2`).
+2. Push the changes to the `main` branch.
+3. Create and push a matching version tag:
 
 ```powershell
 git tag v1.0.2
 git push origin v1.0.2
 ```
 
-GitHub Actions Windows kurulumunu oluşturup GitHub Releases'ta yayımlar. Kurulu Campus yeni sürümü açılışta kontrol eder; indirme tamamlanınca yeniden başlatıp güncellemeyi kurma seçeneği sunar.
+GitHub Actions builds the Windows installer and publishes it to GitHub Releases. Installed copies of Campus check for new releases on launch and offer to restart and install the downloaded update.
 
-## Güncelleme notu
+## Upgrade note
 
-1.0.0 sürümü otomatik güncelleme desteği içermez. Bu depodan yayınlanan ilk 1.0.1 sürümünü bir kez elle kurmak gerekir. Sonraki sürümler uygulama içinden güncellenebilir.
+Version 1.0.0 does not contain the updater. Install version 1.0.1 from this repository once; later releases can be installed from within the app.
 
-## Lisans
+## License
 
-Bu proje için henüz bir açık kaynak lisansı seçilmemiştir.
+No open-source license has been selected for this project yet.
