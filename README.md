@@ -1,2 +1,2 @@
 # campus-dashboard-1.0
-Bilgisayar mühendisliği öğrencileri için koyu temalı kişisel masaüstü paneli: ders, görev, program, not ve dosyalar; GitHub üzerinden otomatik güncelleme.
+A personal desktop dashboard with a dark theme for students: lessons, tasks, schedules, notes, and files.
